@@ -5,7 +5,7 @@ import type { Product } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { ProductGrid } from "./ProductCard";
 
-export type ShopFilters = { q?: string; cat?: string; size?: string; min?: number; max?: number; avail?: string; sort?: string };
+export type ShopFilters = { q?: string | undefined; cat?: string | undefined; size?: string | undefined; min?: number | undefined; max?: number | undefined; avail?: string | undefined; sort?: string | undefined };
 
 export function applyFilters(products: Product[], f: ShopFilters) {
   let list = products.filter((p) => {
